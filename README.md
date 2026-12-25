@@ -8,6 +8,7 @@ Kocaeli Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Genellikle mobil
 |---|---|---|
 | [RetroChat](https://github.com/EmreOuzouns/RetroChat) | PIN tabanlı mesajlaşma, WebRTC arama ve mini oyunlar (Web, Android, iOS, Docker) | [Release](https://github.com/EmreOuzouns/RetroChat/releases/latest) |
 | [CevrimdisiCalisanEkipmanUygulamasi](https://github.com/EmreOuzouns/CevrimdisiCalisanEkipmanUygulamasi) | Lamport saati, toplam sıra ve atomik SQLite ile çevrimdışı ekipman takibi (TypeScript, Expo) | ![CI](https://github.com/EmreOuzouns/CevrimdisiCalisanEkipmanUygulamasi/actions/workflows/ci.yml/badge.svg) |
+| [BalikcilikPWA](https://github.com/EmreOuzouns/BalikcilikPWA) | Open-Meteo (Weather, Marine, Flood), OBIS ve Leaflet ile çift dilli (TR/EL) kıyı balıkçılığı PWA | ![CI](https://github.com/EmreOuzouns/BalikcilikPWA/actions/workflows/ci.yml/badge.svg) |
 | [YouTubeLiveTranslator](https://github.com/EmreOuzouns/YouTubeLiveTranslator) | Chrome MV3 eklentisi ve yerel CUDA (`faster-whisper`) sunucusuyla canlı YouTube çevirisi | ![CI](https://github.com/EmreOuzouns/YouTubeLiveTranslator/actions/workflows/ci.yml/badge.svg) |
 | [Lidar](https://github.com/EmreOuzouns/Lidar) | C ile DBSCAN kümeleme, RANSAC doğru çıkarımı ve köşe kesişimi tespiti | ![CI](https://github.com/EmreOuzouns/Lidar/actions/workflows/ci.yml/badge.svg) |
 
