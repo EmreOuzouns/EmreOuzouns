@@ -17,6 +17,11 @@ Kocaeli Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Genellikle mobil
 - [WeatherApp](https://github.com/EmreOuzouns/WeatherApp): HTML5 Canvas ve Open-Meteo API ile hava durumu PWA uygulaması ([Canlı](https://havadurumuemre.netlify.app/))
 - [TowerDefense](https://github.com/EmreOuzouns/TowerDefense): Java Swing ile 2B kule savunma oyunu
 
+## Ortak projeler
+
+- [Disaster-Ble-Mesh](https://github.com/DogukanBallioglu/Disaster-Ble-Mesh): İnternet kesildiğinde BLE Mesh ve Wi-Fi Direct üzerinden acil durum mesajı taşıyan Android ve web takip sistemi (Java, Node.js, Claude API)
+- [Real-time-voice-cloned-translation](https://github.com/emrkngrfdn/Real-time-voice-cloned-translation): Yerel CUDA (Faster-Whisper, XTTS-v2) veya bulut servisleriyle ses klonlamalı canlı çeviri ve WebRTC/SIP uygulaması (Python, FastAPI)
+
 ## Araçlar
 
 TypeScript, JavaScript, Python, C, Java, React Native (Expo), SQLite, FastAPI, Docker, Git
