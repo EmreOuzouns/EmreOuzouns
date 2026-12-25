@@ -20,3 +20,8 @@ Kocaeli Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Genellikle mobil
 ## Araçlar
 
 TypeScript, JavaScript, Python, C, Java, React Native (Expo), SQLite, FastAPI, Docker, Git
+
+## İletişim
+
+- LinkedIn: [linkedin.com/in/letif-emre-ouzoun-a132843ba](https://www.linkedin.com/in/letif-emre-ouzoun-a132843ba/)
+- E-posta: [ltfeuzun@gmail.com](mailto:ltfeuzun@gmail.com)
